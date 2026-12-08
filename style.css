@@ -1,0 +1,410 @@
+
+/* Saytning umumiy sozlamalari */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* Butun sayt uchun asosiy shrift va rang */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #142D4E;
+}
+
+/* Kontentlarni markazda joylashtirish */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Yuqori menyu */
+header {
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Menyu elementlarini bir qatorga joylashtirish */
+.navbar {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Sayt logotipi */
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #142D4E;
+}
+
+.logo span {
+    color: #3676B8;
+}
+
+/* Menyu havolalari */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #142D4E;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #3676B8;
+}
+
+/* Yuqoridagi hujjat topshirish tugmasi */
+.nav-button {
+    background-color: #142D4E;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background-color: #3676B8;
+    transform: translateY(-3px);
+}
+
+/* Bosh sahifadagi katta banner */
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #142D4E, #244D78);
+    color: white;
+    padding: 80px 0;
+}
+
+/* Banner ichidagi ma'lumotlar */
+.hero-content {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.hero-small {
+    color: #A9C9EA;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #80B8F0;
+}
+
+.hero-description {
+    max-width: 570px;
+    color: #E0EAF5;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* Banner tugmalari */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.main-button,
+.second-button {
+    display: inline-block;
+    padding: 14px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-button {
+    background-color: #FFFFFF;
+    color: #142D4E;
+}
+
+.main-button:hover {
+    background-color: #DCEBFA;
+    transform: translateY(-3px);
+}
+
+.second-button {
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+}
+
+.second-button:hover {
+    background-color: #FFFFFF;
+    color: #142D4E;
+}
+
+/* Umumiy bo'limlar */
+.about,
+.directions,
+.news,
+.admission,
+.contact {
+    padding: 80px 0;
+}
+
+/* Bo'lim sarlavhalari */
+.about h2,
+.directions h2,
+.news h2,
+.admission h2,
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #142D4E;
+}
+
+/* Bo'limlardagi oddiy matnlar */
+.about p,
+.directions p,
+.news p,
+.admission p,
+.contact p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #5D6D7E;
+}
+
+/* Ta'lim yo'nalishlari uchun fon */
+.directions {
+    background-color: #F3F7FC;
+}
+
+/* Yo'nalish kartochkalari */
+.direction-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.direction-card {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(20, 45, 78, 0.07);
+    transition: 0.3s;
+    border-bottom: 3px solid transparent;
+}
+
+.direction-card:hover {
+    transform: translateY(-8px);
+    border-bottom-color: #3676B8;
+    box-shadow: 0 10px 25px rgba(20, 45, 78, 0.12);
+}
+
+.direction-card h3 {
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: #142D4E;
+}
+
+.direction-card p {
+    font-size: 14px;
+}
+
+/* Yangiliklar bo'limi */
+.news {
+    background-color: #FFFFFF;
+}
+
+/* Hujjat topshirishga chaqiruvchi bo'lim */
+.admission {
+    background-color: #EAF1F8;
+    text-align: center;
+}
+
+.admission p {
+    margin-bottom: 25px;
+}
+
+/* Hujjat topshirish bo'limidagi tugma */
+.admission .main-button {
+    background-color: #142D4E;
+    color: #FFFFFF;
+}
+
+.admission .main-button:hover {
+    background-color: #3676B8;
+}
+
+/* Aloqa bo'limi */
+.contact {
+    background-color: #FFFFFF;
+}
+
+.contact p {
+    margin-bottom: 8px;
+}
+
+/* Saytning pastki qismi */
+footer {
+    background-color: #142D4E;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 14px;
+}
+
+/* Telefon va kichik ekranlar uchun moslashuv */
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        padding: 20px 0;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .direction-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Juda kichik ekranlar uchun */
+@media (max-width: 600px) {
+
+    .navbar {
+        justify-content: center;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .direction-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .about,
+    .directions,
+    .news,
+    .admission,
+    .contact {
+        padding: 55px 0;
+    }
+
+    .about h2,
+    .directions h2,
+    .news h2,
+    .admission h2,
+    .contact h2 {
+        font-size: 27px;
+    }
+}
+
+/* Hujjat topshirish formasi */
+.admission-form {
+    max-width: 650px;
+    margin: 35px auto 0;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(20, 45, 78, 0.10);
+    text-align: left;
+}
+
+/* Forma ichidagi har bir maydon */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Maydon nomlari */
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #142D4E;
+}
+
+/* Input, select va textarea dizayni */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #D5DFEA;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    outline: none;
+}
+
+/* Maydon tanlanganda */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #3676B8;
+    box-shadow: 0 0 5px rgba(54, 118, 184, 0.2);
+}
+
+/* Arizani yuborish tugmasi */
+.submit-button {
+    width: 100%;
+    padding: 15px;
+    background-color: #142D4E;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #3676B8;
+}
